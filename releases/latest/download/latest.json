@@ -1,1 +1,6 @@
-try hahahha
+{
+  "version": "2.1.0",
+  "url": "https://github.com/bjchack/mritech-pisofi-updates/releases/download/v2.1.0/mritech-update-v2.1.0.tar.gz",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "notes": "MR ITECH PISOFI v2.1.0 — Initial universal release (Days UI, Promo Rates Days, Solo Voucher, Tailscale ready)"
+}
